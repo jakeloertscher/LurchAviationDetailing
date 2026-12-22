@@ -10936,7 +10936,10 @@ header.masthead {
   background-size: cover;
 }
 header.masthead h1, header.masthead .h1 {
-  font-size: 2.25rem;
+  position: relative;
+  top: -0.25rem;
+  font-size: clamp(0.8rem, 4vw, 3rem);
+  white-space: nowrap;
 }
 @media (min-width: 992px) {
   header.masthead {
@@ -10947,14 +10950,6 @@ header.masthead h1, header.masthead .h1 {
   }
   header.masthead p {
     font-size: 1.15rem;
-  }
-  header.masthead h1, header.masthead .h1 {
-    font-size: 3rem;
-  }
-}
-@media (min-width: 1200px) {
-  header.masthead h1, header.masthead .h1 {
-    font-size: 3.5rem;
   }
 }
 
